@@ -14,7 +14,7 @@ Recorded December 2026; not a fresh live audit.
 | Hostname standardization | Completed |
 | PowerShell 7, Winget, VS Code | Installed |
 | Docker Desktop | Hello-world validation recorded |
-| WSL | Installed; distribution configuration pending |
+| WSL | Docker Desktop WSL 2 backend running; separate development distribution pending |
 | Azure CLI and Google Cloud SDK | Installed |
 | Remote access | Tailscale configured; restricted access to central Floci lab recorded |
 | SSH to MAIN-01 | Follow-up required |
@@ -35,3 +35,7 @@ No credentials, private addresses, device identifiers, raw audit reports or reco
 ## Next steps
 
 Validate the audit script locally, review endpoint protections, resolve SSH configuration, and document recovery after DRP approval. Formal live audits remain deferred until after Christmas.
+
+## December 16 scoped verification
+
+December 16 follow-up: hostname confirmed, Docker client and engine 29.10.1 and disposable hello-world execution passed; WSL 3.0.5.0 reported docker-desktop running under WSL 2. A separate Linux development distribution was not verified. Remote-access software presence was checked, not connectivity. No full audit, recovery acceptance or legacy infrastructure retirement is implied.
