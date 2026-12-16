@@ -25,7 +25,7 @@ Recorded December 2026; not a fresh live audit.
 - [Baseline and acceptance](docs/baseline.md)
 - [Read-only endpoint audit](scripts/Get-EndpointBaseline.ps1) — authored, runtime testing pending.
 - [Maintenance journal](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html)
-- [Project Hermes](https://github.com/scott-renny/project-hermes) — existing reusable Windows provisioning toolkit; reuse rather than duplicate.
+- [Project Hermes](https://github.com/scott-renny/project-hermes) — independent Windows provisioning project; not a dependency of LT-01.
 - [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) — cloud labs and Terraform learning.
 
 ## Security and boundaries
@@ -34,4 +34,4 @@ No credentials, private addresses, device identifiers, raw audit reports or reco
 
 ## Next steps
 
-Validate the audit script locally, review endpoint protections, resolve SSH configuration, evaluate Hermes reuse, and document recovery after DRP approval. Formal live audits remain deferred until after Christmas.
+Validate the audit script locally, review endpoint protections, resolve SSH configuration, and document recovery after DRP approval. Formal live audits remain deferred until after Christmas.
