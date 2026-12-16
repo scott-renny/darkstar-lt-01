@@ -12,4 +12,4 @@ Recorded work: December 6–13, 2026. Documentation established December 16.
 | Recovery | Approved DRP and successful restore | Dependency |
 | Audit script | Run without elevation; review output and unknown states | Pending |
 
-Use the existing Hermes toolkit where suitable. Do not duplicate its provisioning framework. Keep raw evidence private and publish only reviewed summaries. Formal control acceptance requires GRC review. NetBird migration remains deferred.
+Preserve the existing laptop customization and configuration. Hermes remains independent; no provisioning or integration is required. Keep raw evidence private and publish only reviewed summaries. Formal control acceptance requires GRC review. NetBird migration remains deferred.
