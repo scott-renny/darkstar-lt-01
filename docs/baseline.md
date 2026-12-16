@@ -13,3 +13,7 @@ Recorded work: December 6–13, 2026. Documentation established December 16.
 | Audit script | Run without elevation; review output and unknown states | Pending |
 
 Preserve the existing laptop customization and configuration. Hermes remains independent; no provisioning or integration is required. Keep raw evidence private and publish only reviewed summaries. Formal control acceptance requires GRC review. NetBird migration remains deferred.
+
+## December 16 follow-up
+
+December 16 follow-up: hostname confirmed, Docker client and engine 29.10.1 and disposable hello-world execution passed; WSL 3.0.5.0 reported docker-desktop running under WSL 2. A separate Linux development distribution was not verified. Remote-access software presence was checked, not connectivity. No full audit, recovery acceptance or legacy infrastructure retirement is implied.
