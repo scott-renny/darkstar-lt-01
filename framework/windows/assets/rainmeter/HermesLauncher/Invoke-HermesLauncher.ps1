@@ -101,8 +101,13 @@ function Start-HermesConfiguredUri {
     Start-HermesUri -Uri $uri
 }
 
-$projectsRoot = Join-Path $HOME 'Projects'
-$hermesRoot = Join-Path $projectsRoot 'Project-Hermes'
+function Get-HermesFrameworkPath {
+    $path = Get-HermesSetting -Name 'FrameworkPath'
+    if ([string]::IsNullOrWhiteSpace($path) -or -not (Test-Path -LiteralPath $path -PathType Container)) {
+        throw 'Set FrameworkPath to the local DARKSTAR-LT-01 framework/windows directory before using this launcher.'
+    }
+    return $path
+}
 
 try {
     switch ($Action.ToLowerInvariant()) {
@@ -124,20 +129,20 @@ try {
         'notes'         { Start-HermesTarget @('notepad++.exe', 'notepad.exe') }
         'wireshark'     { Start-HermesInstalledApp @('Wireshark') @('wireshark.exe', '%ProgramFiles%\Wireshark\Wireshark.exe') 'https://www.wireshark.org/download.html' }
         'nmap'          { Start-HermesInstalledApp @('Zenmap', 'Nmap') @('zenmap.exe', 'nmap.exe') 'https://nmap.org/download.html' }
-        'netwatch'      { Start-HermesConfiguredUri 'NetWatchUrl' }
+        'nostromo'      { Start-HermesConfiguredUri 'NostromoUrl' }
         'wazuh'         { Start-HermesConfiguredUri 'WazuhUrl' }
         'ssh'           { Start-HermesTarget @('wt.exe') @('ssh', (Get-HermesSetting -Name 'SshHost')) }
         'remote'        { Start-HermesTarget @('code.cmd', 'code.exe') @('--remote', "ssh-remote+$(Get-HermesSetting -Name 'SshHost')", (Get-HermesSetting -Name 'RemotePath')) }
         'vpn'           { Start-HermesUri 'ms-settings:network-vpn' }
         'caddy'         { Start-HermesConfiguredUri 'CaddyUrl' }
-        'github'        { Start-HermesUri 'https://github.com/scott-renny/project-hermes' }
+        'github'        { Start-HermesUri 'https://github.com/scott-renny/darkstar-lt-01' }
         'drawio'        { Start-HermesUri 'https://app.diagrams.net/' }
-        'project'       { Start-HermesTarget @('explorer.exe') @($hermesRoot) }
-        'docs'          { Start-HermesTarget @('explorer.exe') @((Join-Path $hermesRoot 'docs')) }
+        'project'       { Start-HermesTarget @('explorer.exe') @((Get-HermesFrameworkPath)) }
+        'docs'          { Start-HermesTarget @('explorer.exe') @((Join-Path (Get-HermesFrameworkPath) 'docs')) }
         'architecture'  { Start-HermesTarget @('code.cmd', 'code.exe') @('--remote', "ssh-remote+$(Get-HermesSetting -Name 'SshHost')", "$(Get-HermesSetting -Name 'RemotePath')/docs") }
-        'runbooks'      { Start-HermesUri 'https://github.com/scott-renny/cyber-operations-center-engineering-program/search?q=RB-&type=code' }
-        'policies'      { Start-HermesUri 'https://github.com/scott-renny/cyber-operations-center-engineering-program/search?q=policy&type=code' }
-        'repository'    { Start-HermesUri 'https://github.com/scott-renny/cyber-operations-center-engineering-program' }
+        'runbooks'      { Start-HermesConfiguredUri 'RunbooksUrl' }
+        'policies'      { Start-HermesConfiguredUri 'PoliciesUrl' }
+        'repository'    { Start-HermesUri 'https://github.com/scott-renny/darkstar-lt-01' }
         'terminal'      { Start-HermesTarget @('wt.exe') }
         'powershell'    { Start-HermesTarget @('pwsh.exe', 'powershell.exe') }
         'bitwarden'     { Start-HermesInstalledApp @('Bitwarden') @('Bitwarden.exe', '%LOCALAPPDATA%\Programs\Bitwarden\Bitwarden.exe') 'https://bitwarden.com/download/' }

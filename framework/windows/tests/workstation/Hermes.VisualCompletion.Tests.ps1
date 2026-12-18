@@ -89,6 +89,18 @@ Describe 'Hermes visual-completion assets' {
         Get-Content -LiteralPath $launcherScript -Raw | Should -Not -Match 'Documents\\Codex'
     }
 
+    It 'requires explicit settings for replacement service and local paths' {
+        $settings = Import-PowerShellDataFile -LiteralPath $launcherSettings
+        foreach ($key in @('NostromoUrl', 'RunbooksUrl', 'PoliciesUrl', 'FrameworkPath')) {
+            $settings.ContainsKey($key) | Should -BeTrue
+            $settings[$key] | Should -BeNullOrEmpty
+        }
+        $content = Get-Content -LiteralPath $launcherScript -Raw
+        $content | Should -Not -Match 'NetWatchUrl|cyber-operations-center-engineering-program'
+        $content | Should -Match 'Get-HermesFrameworkPath'
+        $content | Should -Match 'github.com/scott-renny/darkstar-lt-01'
+    }
+
     It 'includes a parseable guarded lock-screen installer' {
         $lockScreenScript | Should -Exist
         $tokens = $null

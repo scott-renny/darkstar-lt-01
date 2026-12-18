@@ -3,6 +3,7 @@
 ## 2026-12-18 — Windows framework source import
 
 - Imported the complete pinned Hermes v1.0.1 source into `framework/windows` with the original MIT notice; verified all 212 file hashes and modes against the source tree.
+- Reconciled current optional launcher defaults and portable example paths; historical layouts remain explicitly non-deployable examples. Added Windows-hosted regression CI with a fresh acceptance gate.
 - Historical repository and release evidence remain intact. Fresh Windows Pester acceptance and live deployment are not claimed.
 
 ## 2026-12-16

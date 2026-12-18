@@ -3,9 +3,12 @@
     SshHost     = 'hermes-remote-host'
     RemotePath  = '/home/user/engineering-project'
 
-    # Private COC addresses are intentionally local configuration.
-    # Add each HTTPS address after the service is available through the VPN.
-    NetWatchUrl = ''
+    # Private DARKSTAR addresses and local framework path belong in the ignored local settings.
+    # Leave empty until an approved service and access path are verified.
+    NostromoUrl = ''
+    RunbooksUrl = ''
+    PoliciesUrl = ''
+    FrameworkPath = ''
     WazuhUrl    = ''
     CaddyUrl    = ''
 }

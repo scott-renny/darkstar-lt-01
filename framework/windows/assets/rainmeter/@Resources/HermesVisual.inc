@@ -10,8 +10,8 @@ GoodColor=84,224,157,255
 FontFace=Segoe UI
 MonoFontFace=Cascadia Mono
 
-; Private COC addresses belong here. Leave a value empty until that service exists.
-NetWatchUrl=
+; Private DARKSTAR addresses belong here. Leave a value empty until that service exists.
+NostromoUrl=
 WazuhUrl=
 CaddyUrl=
 DashboardUrl=

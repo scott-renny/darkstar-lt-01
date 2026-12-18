@@ -15,12 +15,8 @@
     }
 
     OperationalReferences = @{
-        Repository = 'https://github.com/scott-renny/cyber-operations-center-engineering-program'
-        Runbooks   = @(
-            'RB-011-backup-job-failure'
-            'RB-012-repository-integrity-validation'
-            'RB-013-file-restore'
-            'RB-014-full-system-restore'
-        )
+        # Governance owns current references; supply approved links locally.
+        Repository = ''
+        Runbooks   = @()
     }
 }

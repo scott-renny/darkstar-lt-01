@@ -10,6 +10,8 @@
 
 </div>
 
+> **Historical framework, now owned by DARKSTAR-LT-01.** This README records the retired Hermes release history. Current source lives here; see the [LT-01 transition and acceptance record](../../docs/hermes-transition.md). Historical test counts are not fresh acceptance. Do not deploy workstation changes without current approval.
+
 [Overview](#overview) · [Current Status](#current-status) · [Project Objectives](#project-objectives) · [Quick Start](#quick-start) · [Architecture](#architecture) · [Module Standards](#module-standards)
 
 ---
@@ -179,8 +181,8 @@ and recoverable workflow for the supported Windows 11 workstation profile.
 Clone the repository:
 
 ```powershell
-git clone https://github.com/scott-renny/project-hermes.git
-cd project-hermes
+git clone https://github.com/scott-renny/darkstar-lt-01.git
+cd darkstar-lt-01/framework/windows
 ```
 
 Validate the local environment:
