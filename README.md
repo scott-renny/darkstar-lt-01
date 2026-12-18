@@ -37,7 +37,7 @@ No credentials, private addresses, device identifiers, raw audit reports or reco
 
 ## Next steps
 
-Local maintenance and core endpoint security checks are complete for this scope. MAIN-01 was offline at the access check; validate SSH during its commissioning, verify monitoring from a genuinely off-site connection when available, confirm independent access to the encryption recovery key without disclosing it, and document recovery after DRP approval. The scoped commissioning and maintenance evidence below does not imply formal GRC control acceptance.
+Local maintenance and core endpoint security checks are complete for this scope. MAIN-01 was offline at the access check; validate SSH during its commissioning, verify monitoring from a genuinely off-site connection when available, confirm independent access to the encryption recovery key without disclosing it, and document recovery after the planned DRP implementation is separately approved and tested. The scoped commissioning and maintenance evidence below does not imply formal GRC control acceptance.
 
 ## December 16 scoped verification
 

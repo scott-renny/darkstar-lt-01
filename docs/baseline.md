@@ -10,7 +10,7 @@ Recorded work: December 6–13, 2026. Documentation established December 16.
 | SSH | Intended access verified for required systems | Legacy server and GitHub access verified; MAIN-01 offline at final check; negative authorization tests not revalidated |
 | Endpoint protection | Firewall, encryption, Secure Boot, Defender and updates assessed | Core local checks passed; formal GRC control assessment remains open |
 | Endpoint monitoring | Standard identity active; Sysmon and file integrity data reach manager | Verified on private overlay; independent off-site test outstanding |
-| Recovery | Approved DRP and successful restore | Dependency |
+| Recovery | DRP design documented; approved implementation and successful restore needed | Dependency |
 | Audit script | Run without elevation; review output and unknown states | Passed in elevated and standard-user sessions; expected privilege-limited Secure Boot result |
 
 Preserve the existing laptop customization and configuration. Hermes remains independent; no provisioning or integration is required. Keep raw evidence private and publish only reviewed summaries. Formal control acceptance requires GRC review. NetBird migration remains deferred.
