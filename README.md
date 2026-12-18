@@ -26,7 +26,8 @@ Recorded December 2026; not a fresh live audit.
 
 - [Baseline and acceptance](docs/baseline.md)
 - [Read-only endpoint audit](scripts/Get-EndpointBaseline.ps1) — authored, runtime testing pending.
-- [Maintenance journal](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html)
+- [December 18 endpoint maintenance and telemetry journal](https://scott-renny.github.io/journal/validating-darkstar-lt-01-monitoring.html)
+- [Historical maintenance journal](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html)
 - [Project Hermes](https://github.com/scott-renny/project-hermes) — independent Windows provisioning project; not a dependency of LT-01.
 - [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) — cloud labs and Terraform learning.
 
