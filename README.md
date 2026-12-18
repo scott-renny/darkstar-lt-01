@@ -12,13 +12,15 @@ Recorded December 2026; not a fresh live audit.
 | Capability | Status |
 |---|---|
 | Hostname standardization | Completed |
-| PowerShell 7, Winget, VS Code | Installed |
-| Docker Desktop | Hello-world validation recorded |
-| WSL | Docker Desktop WSL 2 backend running; separate development distribution pending |
-| Azure CLI and Google Cloud SDK | Installed |
-| Remote access | Tailscale configured; restricted access to central Floci lab recorded |
+| PowerShell 7, Winget, VS Code | Installed and validated; development extensions configured |
+| Docker Desktop | Updated; engine and disposable hello-world execution verified |
+| WSL | Docker Desktop WSL 2 backend validated; separate development distribution intentionally not required |
+| AWS CLI, Azure CLI, Google Cloud SDK | Installed, updated and version-checked |
+| Infrastructure and scripting tools | Terraform, Python, Git, GitHub CLI and PSScriptAnalyzer validated |
+| Remote access | Tailscale service and SSH to the legacy server verified; GitHub SSH access verified |
 | SSH to MAIN-01 | Follow-up required |
-| Endpoint hardening and recovery | Assessment pending |
+| Endpoint monitoring | Wazuh agent identity migration, Sysmon delivery and file integrity monitoring verified over private overlay |
+| Endpoint protection and recovery | Scoped checks recorded; formal control assessment and recovery acceptance remain pending |
 
 ## Engineering records
 
@@ -34,8 +36,16 @@ No credentials, private addresses, device identifiers, raw audit reports or reco
 
 ## Next steps
 
-Validate the audit script locally, review endpoint protections, resolve SSH configuration, and document recovery after DRP approval. Formal live audits remain deferred until after Christmas.
+Validate the repository audit script locally, complete outstanding endpoint protection assessment and MAIN-01 SSH acceptance, verify monitoring from a genuinely off-site connection when available, and document recovery after DRP approval. The scoped commissioning and maintenance evidence below does not imply formal GRC control acceptance.
 
 ## December 16 scoped verification
 
 December 16 follow-up: hostname confirmed, Docker client and engine 29.10.1 and disposable hello-world execution passed; WSL 3.0.5.0 reported docker-desktop running under WSL 2. A separate Linux development distribution was not verified. Remote-access software presence was checked, not connectivity. No full audit, recovery acceptance or legacy infrastructure retirement is implied.
+
+## December 18 commissioning follow-up
+
+Scoped operational validation completed: selected application updates, removal of unused consumer components, signed-driver/device health review, Docker execution, cloud and development CLI checks, PowerShell static analysis, and GitHub/legacy-server SSH connectivity. The standalone Linux development distribution was deliberately omitted because Linux administration is performed on the existing Linux systems.
+
+Endpoint monitoring was upgraded and migrated to the standardized identity. A manager metadata synchronization issue was resolved before the legacy agent registration was removed. Local configuration assessment and file integrity scans completed; manager-side scan metadata and a controlled Sysmon alert were verified. The transport was then moved to the existing private overlay network and fresh alert delivery was confirmed. Enrollment remained closed; no new inbound service or firewall rule was introduced. Actual off-site validation and formal recovery acceptance remain outstanding.
+
+See [baseline and acceptance](docs/baseline.md) for the scoped evidence and remaining dependencies. No secrets, private network addresses, raw logs, or identity keys are published.
