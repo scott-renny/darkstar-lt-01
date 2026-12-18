@@ -7,11 +7,11 @@ Recorded work: December 6–13, 2026. Documentation established December 16.
 | Host identity | Standard hostname | Recorded complete |
 | Docker | Disposable hello-world container succeeds | Recorded pass |
 | WSL | Required Docker backend starts | Verified; separate development distribution intentionally unnecessary |
-| SSH | Intended access verified for required systems | Legacy server and GitHub access verified; MAIN-01 and negative authorization tests not revalidated |
-| Endpoint protection | Firewall, encryption, Secure Boot, Defender and updates assessed | Scoped update and Controlled Folder Access evidence recorded; full control assessment pending |
+| SSH | Intended access verified for required systems | Legacy server and GitHub access verified; MAIN-01 offline at final check; negative authorization tests not revalidated |
+| Endpoint protection | Firewall, encryption, Secure Boot, Defender and updates assessed | Core local checks passed; formal GRC control assessment remains open |
 | Endpoint monitoring | Standard identity active; Sysmon and file integrity data reach manager | Verified on private overlay; independent off-site test outstanding |
 | Recovery | Approved DRP and successful restore | Dependency |
-| Audit script | Run without elevation; review output and unknown states | Pending |
+| Audit script | Run without elevation; review output and unknown states | Passed in elevated and standard-user sessions; expected privilege-limited Secure Boot result |
 
 Preserve the existing laptop customization and configuration. Hermes remains independent; no provisioning or integration is required. Keep raw evidence private and publish only reviewed summaries. Formal control acceptance requires GRC review. NetBird migration remains deferred.
 
@@ -38,13 +38,26 @@ The following results are based on operator-provided command output, not an inde
 | Private overlay transport | TCP connectivity, authenticated Wazuh connection and a controlled Sysmon-derived alert received by the manager; off-site operation not yet tested |
 | Reboot indicators | Windows Update and component servicing checks showed no pending reboot at the time checked |
 
+### Native security and repository audit follow-up (December 18)
+
+| Check | Observed outcome |
+|---|---|
+| Defender | Normal active mode; antivirus, real-time, behavior, download and network inspection protections and tamper protection enabled; signature age reported 0 days |
+| Ransomware and cloud protection | Controlled Folder Access and PUA protection enabled; advanced cloud reporting and safe sample submission configured |
+| Firewall | All three effective profiles enabled; default inbound Block and outbound Allow |
+| Firmware and encryption | Secure Boot confirmed by elevated command; TPM present, ready, enabled and activated, not locked out; OS volume used-space-only encryption complete (100% reported), XTS-AES 128, protection on, TPM and numerical recovery password protectors present |
+| Recovery environment | Windows RE enabled; neither recovery-key accessibility nor a restore was verified |
+| Security services | Defender, network inspection, firewall, Windows Security, Wazuh and Tailscale running |
+| Audit script | Reviewed Git blob `8f5c08dd5b6365990df376f79123d1a6bef54c02` matched local clone; PSScriptAnalyzer reported no diagnostics; elevated and standard-user JSON execution passed. Standard-user Secure Boot correctly returned unknown (insufficient privilege); independent elevated result was true. |
+| MAIN-01 SSH | Tailnet peer offline at final check; SSH alias present, live authentication deferred to MAIN-01 commissioning |
+
 ### Acceptance boundaries
 
 - No independent restore or disaster recovery acceptance is claimed. Recovery remains dependent on the approved DARKSTAR-GRC DRP.
-- The repository audit script was not run in this session; full endpoint security control acceptance remains open. The available command excerpts do not independently establish the complete firewall, disk encryption or Secure Boot state.
+- Core native security checks and audit script runtime validation passed based on operator output; formal GRC control effectiveness and CIS compliance remain unassessed. A recovery password protector exists; independent retrieval must still be confirmed privately.
 - The Windows 11 Enterprise assessment policy was observed running on a Windows 11 Home endpoint. A completed scan is not a claim of CIS benchmark compliance; applicability of findings must be assessed separately.
 - Actual off-site overlay connectivity is not proven by a test performed at home. Validate during the next appropriate off-site opportunity. The endpoint will require reassessment during the planned NetBird migration.
-- MAIN-01 SSH acceptance was not revalidated during this session.
+- MAIN-01 was offline at the final check; live SSH acceptance is a dependency of its commissioning.
 - No new infrastructure automation service was deployed; centralized patching and AI-assisted SOC integration remain future work.
 
 Only sanitized summaries are published. Raw evidence and addressing details remain private.
