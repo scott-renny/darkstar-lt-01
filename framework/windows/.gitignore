@@ -1,0 +1,44 @@
+# Generated Hermes runtime data
+logs/*
+!logs/.gitkeep
+
+exports/
+
+# Temporary and backup files
+*.bak
+*.tmp
+*.old
+*.log
+*.out.txt
+*.err.txt
+*~
+
+# Dated module backup directories
+modules/**/*.backup-*
+modules/**/*backup-*
+
+# PowerShell and editor artifacts
+.vscode/
+.history/
+*.ps1xml
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Secrets and credentials
+*.key
+*.pem
+*.pfx
+*.p12
+.env
+.env.*
+credentials*
+secrets*
+
+# Local Hermes overrides and private infrastructure configuration
+assets/rainmeter/HermesLauncher/HermesLauncher.settings.psd1
+configs/**/*.local.psd1
+configs/local/
+wireguard/*.conf
+*.wireguard.conf
