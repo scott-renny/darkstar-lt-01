@@ -20,12 +20,12 @@ Recorded December 2026; not a fresh live audit.
 | Remote access | Tailscale service and SSH to the legacy server verified; GitHub SSH access verified |
 | SSH to MAIN-01 | Follow-up required |
 | Endpoint monitoring | Wazuh agent identity migration, Sysmon delivery and file integrity monitoring verified over private overlay |
-| Endpoint protection and recovery | Scoped checks recorded; formal control assessment and recovery acceptance remain pending |
+| Endpoint protection and recovery | Core local security checks passed; formal control assessment and recovery acceptance remain pending |
 
 ## Engineering records
 
 - [Baseline and acceptance](docs/baseline.md)
-- [Read-only endpoint audit](scripts/Get-EndpointBaseline.ps1) — authored, runtime testing pending.
+- [Read-only endpoint audit](scripts/Get-EndpointBaseline.ps1) — integrity, static analysis and elevated/standard-user execution verified.
 - [December 18 endpoint maintenance and telemetry journal](https://scott-renny.github.io/journal/validating-darkstar-lt-01-monitoring.html)
 - [Historical maintenance journal](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html)
 - [Project Hermes](https://github.com/scott-renny/project-hermes) — independent Windows provisioning project; not a dependency of LT-01.
@@ -37,7 +37,7 @@ No credentials, private addresses, device identifiers, raw audit reports or reco
 
 ## Next steps
 
-Validate the repository audit script locally, complete outstanding endpoint protection assessment and MAIN-01 SSH acceptance, verify monitoring from a genuinely off-site connection when available, and document recovery after DRP approval. The scoped commissioning and maintenance evidence below does not imply formal GRC control acceptance.
+Local maintenance and core endpoint security checks are complete for this scope. MAIN-01 was offline at the access check; validate SSH during its commissioning, verify monitoring from a genuinely off-site connection when available, confirm independent access to the encryption recovery key without disclosing it, and document recovery after DRP approval. The scoped commissioning and maintenance evidence below does not imply formal GRC control acceptance.
 
 ## December 16 scoped verification
 
@@ -48,5 +48,7 @@ December 16 follow-up: hostname confirmed, Docker client and engine 29.10.1 and 
 Scoped operational validation completed: selected application updates, removal of unused consumer components, signed-driver/device health review, Docker execution, cloud and development CLI checks, PowerShell static analysis, and GitHub/legacy-server SSH connectivity. The standalone Linux development distribution was deliberately omitted because Linux administration is performed on the existing Linux systems.
 
 Endpoint monitoring was upgraded and migrated to the standardized identity. A manager metadata synchronization issue was resolved before the legacy agent registration was removed. Local configuration assessment and file integrity scans completed; manager-side scan metadata and a controlled Sysmon alert were verified. The transport was then moved to the existing private overlay network and fresh alert delivery was confirmed. Enrollment remained closed; no new inbound service or firewall rule was introduced. Actual off-site validation and formal recovery acceptance remain outstanding.
+
+The native endpoint security assessment verified Defender, ransomware and cloud protection, firewall profiles, Secure Boot, ready TPM, active OS volume encryption and enabled Windows RE. The existing read-only audit passed static analysis and both elevated and standard-user execution. Non-elevated Secure Boot was correctly reported as unknown due to privilege limitations. These are scoped observations, not CIS compliance or restoration evidence.
 
 See [baseline and acceptance](docs/baseline.md) for the scoped evidence and remaining dependencies. No secrets, private network addresses, raw logs, or identity keys are published.
