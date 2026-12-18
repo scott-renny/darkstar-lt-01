@@ -10,7 +10,17 @@ Effective 2026-12-18, Project Hermes is retired as an independent project. LT-01
 - [Exact initial import commit](https://github.com/scott-renny/darkstar-lt-01/commit/42e8b5d6ad06e86237f4d96049a8d76455a7008d): 212 tracked files (174 text, 38 binary), matching every source blob SHA and file mode. Initial subtree SHA: `26c9c81c2ff67cfee8f1415de18139246183c26c`.
 - The original repository retains complete commit history; the LT-01 import preserves the exact pinned snapshot and provenance, not a duplicate of its historical commit graph. The [MIT license](../framework/windows/LICENSE) is retained.
 
-The historical v1.0.1 record of 381 Pester passes, zero failures and 15 valid manifests is not acceptance of this import. Initial source integrity is verified; fresh isolated Windows regression acceptance is pending. The [Windows regression workflow](../.github/workflows/windows-framework.yml) runs on a disposable GitHub-hosted Windows runner and does not configure LT-01. The gate requires at least 382 passing tests (381 historical floor plus one new configuration test), no failures and 15 valid module manifests.
+The historical v1.0.1 record of 381 Pester passes, zero failures and 15 valid manifests is not acceptance of this import. Initial source integrity and fresh isolated Windows regression acceptance are verified. The [Windows regression workflow](../.github/workflows/windows-framework.yml) runs on a disposable GitHub-hosted Windows runner and does not configure LT-01. The gate requires at least 382 passing tests (381 historical floor plus one new configuration test), no failures and 15 valid module manifests.
+
+## Fresh isolated Windows regression evidence
+
+- Tested revision: [5014b4eaee40bff5a562884337d853fbab854561](https://github.com/scott-renny/darkstar-lt-01/commit/5014b4eaee40bff5a562884337d853fbab854561).
+- [GitHub Actions run 50336524218](https://github.com/scott-renny/darkstar-lt-01/actions/runs/50336524218), completed successfully on 2026-12-18 at 11:20 AM Eastern.
+- Pester 6.3.0: **382 passed, 0 failed, 0 skipped, 0 inconclusive, 0 not run**; all 77 PowerShell files parsed and 15 module manifests validated.
+- All 40 optional launcher actions resolve; four unverified local settings are blank by default. Relative links in the scoped documentation resolve.
+- CI emitted an infrastructure dependency warning for the inherited pinned checkout action's Node.js 20 target (runner forced Node.js 24); the job succeeded. Review that pin in ordinary dependency maintenance.
+
+This is repository-level regression acceptance of the tested revision, not evidence of a fresh endpoint audit, real workload reconfiguration, formal GRC control acceptance or recovery test.
 
 ## Scope and safety
 

@@ -28,7 +28,7 @@ Recorded December 2026; not a fresh live audit.
 - [Read-only endpoint audit](scripts/Get-EndpointBaseline.ps1) — integrity, static analysis and elevated/standard-user execution verified.
 - [December 18 endpoint maintenance and telemetry journal](https://scott-renny.github.io/journal/validating-darkstar-lt-01-monitoring.html)
 - [Historical maintenance journal](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html)
-- [Project Hermes](https://github.com/scott-renny/project-hermes) — retired historical Windows provisioning framework; LT-01 now owns the [imported Windows framework](framework/windows). Exact pinned source integrity is verified; fresh Windows regression acceptance remains pending. See [transition record](docs/hermes-transition.md).
+- [Project Hermes](https://github.com/scott-renny/project-hermes) — retired historical Windows provisioning framework; LT-01 now owns the [imported Windows framework](framework/windows). Exact pinned source integrity and fresh isolated Windows regression are verified: 382 passed, zero failed or skipped; 15 module manifests valid. No live workstation change or recovery acceptance is implied. See [transition record](docs/hermes-transition.md).
 - [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) — cloud labs and Terraform learning.
 
 ## Security and boundaries
