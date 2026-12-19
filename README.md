@@ -18,7 +18,7 @@ Recorded December 2026; not a fresh live audit.
 | AWS CLI, Azure CLI, Google Cloud SDK | Installed, updated and version-checked |
 | Infrastructure and scripting tools | Terraform, Python, Git, GitHub CLI and PSScriptAnalyzer validated |
 | Remote access | Tailscale service and SSH to the legacy server verified; GitHub SSH access verified |
-| SSH to MAIN-01 | Follow-up required |
+| SSH to MAIN-01 | Authorized access verified after Tailscale restart and full reboot, December 19 |
 | Endpoint monitoring | Wazuh agent identity migration, Sysmon delivery and file integrity monitoring verified over private overlay |
 | Endpoint protection and recovery | Core local security checks passed; formal control assessment and recovery acceptance remain pending |
 
@@ -37,7 +37,7 @@ No credentials, private addresses, device identifiers, raw audit reports or reco
 
 ## Next steps
 
-Local maintenance and core endpoint security checks are complete for this scope. MAIN-01 was offline at the access check; validate SSH during its commissioning, verify monitoring from a genuinely off-site connection when available, confirm independent access to the encryption recovery key without disclosing it, and document recovery after the planned DRP implementation is separately approved and tested. The scoped commissioning and maintenance evidence below does not imply formal GRC control acceptance.
+Local maintenance and core endpoint security checks are complete for this scope. MAIN-01 was offline at the original check; authorized SSH was subsequently validated during its commissioning. Verify monitoring from a genuinely off-site connection when available, confirm independent access to the encryption recovery key without disclosing it, and document recovery after the planned DRP implementation is separately approved and tested. The scoped commissioning and maintenance evidence below does not imply formal GRC control acceptance.
 
 ## December 16 scoped verification
 
@@ -52,3 +52,5 @@ Endpoint monitoring was upgraded and migrated to the standardized identity. A ma
 The native endpoint security assessment verified Defender, ransomware and cloud protection, firewall profiles, Secure Boot, ready TPM, active OS volume encryption and enabled Windows RE. The existing read-only audit passed static analysis and both elevated and standard-user execution. Non-elevated Secure Boot was correctly reported as unknown due to privilege limitations. These are scoped observations, not CIS compliance or restoration evidence.
 
 See [baseline and acceptance](docs/baseline.md) for the scoped evidence and remaining dependencies. No secrets, private network addresses, raw logs, or identity keys are published.
+
+December 19 cross-system evidence: LT-01 verified Conftest's Linux release SHA-256 and GitHub artifact provenance before a matching archive was installed on MAIN-01. This was verification of a Linux artifact, not a new Windows Conftest installation. See [MAIN-01 toolkit record](https://github.com/scott-renny/darkstar-main-01/blob/main/docs/build/commissioning-journal.md#entry-009--engineering-toolkit-and-final-commissioning-health-checkpoint-2026-12-19).
