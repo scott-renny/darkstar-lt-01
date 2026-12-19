@@ -61,3 +61,7 @@ The following results are based on operator-provided command output, not an inde
 - No new infrastructure automation service was deployed; centralized patching and AI-assisted SOC integration remain future work.
 
 Only sanitized summaries are published. Raw evidence and addressing details remain private.
+
+## December 19 cross-system follow-up
+
+The designated laptop successfully authenticated to MAIN-01 after the workstation's Tailscale upgrade and SSH readiness repair, including a deliberate Tailscale service restart. This supersedes the earlier availability blocker for the scoped positive path; full post-change workstation reboot, fresh denial tests and off-site validation remain open. See the [MAIN-01 commissioning journal](https://github.com/scott-renny/darkstar-main-01/blob/main/docs/build/commissioning-journal.md). The Atlas manager reported both endpoint agents active after MAIN-01 onboarding; no new laptop settings were changed.
