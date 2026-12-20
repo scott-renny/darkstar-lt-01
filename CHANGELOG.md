@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-20 — Hardware authentication checkpoint
+
+- Verified the assigned hardware authenticator and PIN through Linux tooling; safely migrated a legacy service registration and retested sign-in. Other identity-provider enrollment and lost-key recovery testing remain open. No laptop configuration changes.
+
 ## 2026-12-18 — Windows framework source import
 
 - Imported the complete pinned Hermes v1.0.1 source into `framework/windows` with the original MIT notice; verified all 212 file hashes and modes against the source tree.

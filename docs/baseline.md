@@ -65,3 +65,7 @@ Only sanitized summaries are published. Raw evidence and addressing details rema
 ## December 19 cross-system follow-up
 
 The designated laptop successfully authenticated to MAIN-01 after the workstation's Tailscale upgrade and SSH readiness repair, including a deliberate Tailscale service restart. This supersedes the earlier availability blocker for the scoped positive path; a subsequent controlled workstation reboot also passed authorized laptop SSH; fresh denial tests and off-site validation remain open. See the [MAIN-01 commissioning journal](https://github.com/scott-renny/darkstar-main-01/blob/main/docs/build/commissioning-journal.md). The Atlas manager reported both endpoint agents active after MAIN-01 onboarding; no new laptop settings were changed.
+
+## December 20 hardware authentication follow-up
+
+Owner-provided Linux discovery and PIN-authenticated metadata confirmed the assigned USB FIDO2 authenticator. Its legacy registration in a supported service was replaced only after alternate factors were tested; subsequent sign-in passed. An existing resident credential on a separate identity provider was preserved. Windows-based enrollment of alternate keys is deferred until physical laptop access; no Windows login or SSH hardware-key change, recovery drill, or local re-provisioning was performed. Detailed account inventory and troubleshooting are private GRC evidence.
