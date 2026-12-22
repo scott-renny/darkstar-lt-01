@@ -76,3 +76,7 @@ Owner-provided Linux discovery and PIN-authenticated metadata confirmed the assi
 - Defender Operational channel collected; EICAR detection (1116) and remediation (1117), plus Controlled Folder Access block (1123) confirmed centrally. Test fixture removed. Defender real-time, behavior, firewall and tamper protection remained enabled; Controlled Folder Access not bypassed.
 - Migration/transfer and identified residual artifacts removed; owner manually removed six protected Documents items and verified absence. Current active configuration hash unchanged; no claim of secure erasure or full endpoint assurance.
 - Independent recovery and broader control/coverage tests remain open. [Central acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
+
+## December 22 — Atlas post-maintenance access checkpoint
+
+Owner reconnected from LT-01 to Atlas using approved SSH after the controlled server reboot; recent telemetry from LT-01 and the other two agents was confirmed centrally. No additional LT-01 configuration or endpoint tests in this server maintenance scope. [Sanitized maintenance acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).
