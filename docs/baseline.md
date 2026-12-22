@@ -69,3 +69,10 @@ The designated laptop successfully authenticated to MAIN-01 after the workstatio
 ## December 20 hardware authentication follow-up
 
 Owner-provided Linux discovery and PIN-authenticated metadata confirmed the assigned USB FIDO2 authenticator. Its legacy registration in a supported service was replaced only after alternate factors were tested; subsequent sign-in passed. An existing resident credential on a separate identity provider was preserved. Windows-based enrollment of alternate keys is deferred until physical laptop access; no Windows login or SSH hardware-key change, recovery drill, or local re-provisioning was performed. Detailed account inventory and troubleshooting are private GRC evidence.
+
+## December 21–22 Wazuh 5 production acceptance
+
+- Agent 5.0.0, service automatic/running, private-overlay telemetry verified centrally.
+- Defender Operational channel collected; EICAR detection (1116) and remediation (1117), plus Controlled Folder Access block (1123) confirmed centrally. Test fixture removed. Defender real-time, behavior, firewall and tamper protection remained enabled; Controlled Folder Access not bypassed.
+- Migration/transfer and identified residual artifacts removed; owner manually removed six protected Documents items and verified absence. Current active configuration hash unchanged; no claim of secure erasure or full endpoint assurance.
+- Independent recovery and broader control/coverage tests remain open. [Central acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md).

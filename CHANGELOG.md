@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-21 — Wazuh 5 production acceptance
+
+- Migrated to Wazuh 5.0.0 and verified Defender EICAR detection/remediation plus Controlled Folder Access event ingestion without disabling protection; removed identified obsolete migration artifacts.
+
 ## 2026-12-20 — Hardware authentication checkpoint
 
 - Verified the assigned hardware authenticator and PIN through Linux tooling; safely migrated a legacy service registration and retested sign-in. Other identity-provider enrollment and lost-key recovery testing remain open. No laptop configuration changes.

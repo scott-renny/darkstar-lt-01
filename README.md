@@ -19,7 +19,7 @@ Recorded December 2026; not a fresh live audit.
 | Infrastructure and scripting tools | Terraform, Python, Git, GitHub CLI and PSScriptAnalyzer validated |
 | Remote access | Tailscale service and SSH to the legacy server verified; GitHub SSH access verified |
 | SSH to MAIN-01 | Authorized access verified after Tailscale restart and full reboot, December 19 |
-| Endpoint monitoring | Wazuh agent identity migration, Sysmon delivery and file integrity monitoring verified over private overlay |
+| Endpoint monitoring | Wazuh 5.0.0 agent; fresh private-overlay telemetry, Defender test detection/quarantine and Controlled Folder Access ingestion verified |
 | Endpoint protection and recovery | Core local security checks passed; formal control assessment and recovery acceptance remain pending |
 
 ## Engineering records
@@ -54,3 +54,7 @@ The native endpoint security assessment verified Defender, ransomware and cloud 
 See [baseline and acceptance](docs/baseline.md) for the scoped evidence and remaining dependencies. No secrets, private network addresses, raw logs, or identity keys are published.
 
 December 19 cross-system evidence: LT-01 verified Conftest's Linux release SHA-256 and GitHub artifact provenance before a matching archive was installed on MAIN-01. This was verification of a Linux artifact, not a new Windows Conftest installation. See [MAIN-01 toolkit record](https://github.com/scott-renny/darkstar-main-01/blob/main/docs/build/commissioning-journal.md#entry-009--engineering-toolkit-and-final-commissioning-health-checkpoint-2026-12-19).
+
+## December 21–22 Wazuh 5 checkpoint
+
+Wazuh 5 agent service and telemetry to Atlas verified. Defender detected/quarantined the benign EICAR fixture; Controlled Folder Access blocked a protected-folder modification and the event appeared centrally. Targeted obsolete migration artifacts and test files were removed without changing the active configuration or weakening Defender/firewall controls. [Endpoint baseline](docs/baseline.md) · [Central acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
