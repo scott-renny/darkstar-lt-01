@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-28 — Windows endpoint security acceptance
+
+- Verified Defender correlation, selected native firewall delivery and reboot, seven ASR audit settings, increased log capacity and final live collection; compatibility and final collector reboot remain open. [Record](docs/security-hardening-2026-12-28.md).
+
 ## 2026-12-21 — Wazuh 5 production acceptance
 
 - Migrated to Wazuh 5.0.0 and verified Defender EICAR detection/remediation plus Controlled Folder Access event ingestion without disabling protection; removed identified obsolete migration artifacts.

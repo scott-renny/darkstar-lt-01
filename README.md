@@ -20,9 +20,11 @@ Recorded December 2026; not a fresh live audit.
 | Remote access | Tailscale service and SSH to the legacy server verified; GitHub SSH access verified |
 | SSH to MAIN-01 | Authorized access verified after Tailscale restart and full reboot, December 19 |
 | Endpoint monitoring | Wazuh 5.0.0 agent; fresh private-overlay telemetry, Defender test detection/quarantine and Controlled Folder Access ingestion verified |
-| Endpoint protection and recovery | Core local security checks passed; formal control assessment and recovery acceptance remain pending |
+| Endpoint protection and recovery | Defender correlation, selected firewall telemetry, ASR audit configuration and retention changes validated; runtime ASR observation and independent recovery open |
 
 ## Engineering records
+
+- [Windows endpoint security acceptance — 2026-12-28](docs/security-hardening-2026-12-28.md) — scoped technical acceptance; broader assurance, retention and recovery remain open.
 
 - [Baseline and acceptance](docs/baseline.md)
 - [Read-only endpoint audit](scripts/Get-EndpointBaseline.ps1) — integrity, static analysis and elevated/standard-user execution verified.
