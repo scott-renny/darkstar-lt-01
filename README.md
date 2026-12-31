@@ -22,6 +22,20 @@ Recorded December 2026; not a fresh live audit.
 | Endpoint monitoring | Wazuh 5.0.0 agent; fresh private-overlay telemetry, Defender test detection/quarantine and Controlled Folder Access ingestion verified |
 | Endpoint protection and recovery | Defender correlation, selected firewall telemetry, ASR audit configuration and retention changes validated; runtime ASR observation and independent recovery open |
 
+
+## Endpoint engineering role
+
+```mermaid
+flowchart TD
+    A[Windows administration and learning endpoint] --> B[Cloud and development tooling]
+    A --> C[Remote administration]
+    A --> D[Docker and WSL backend]
+    A --> E[Endpoint protection and monitoring]
+    A -. Open verification gate .-> F[Independent recovery and off-site validation]
+```
+
+Based on the documented December 2026 baseline. Source: [baseline and acceptance](docs/baseline.md). This is not a new endpoint audit.
+
 ## Engineering records
 
 - [Windows endpoint security acceptance — 2026-12-28](docs/security-hardening-2026-12-28.md) — scoped technical acceptance; broader assurance, retention and recovery remain open.
