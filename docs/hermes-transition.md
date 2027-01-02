@@ -1,7 +1,7 @@
 # Hermes retirement and ownership transition
 > **Public sanitization notice:** Internal endpoint and automation-host identifiers have been replaced with role descriptions. Historical commit identifiers and test results are retained, but the original repository URL is intentionally omitted.
 
-Effective 2026-12-18, Project Hermes is retired as an independent project. Windows endpoint owns future Windows workstation provisioning, maintenance, customization and recovery engineering.
+Effective 2026-12-18, Project Hermes is retired as an independent project. The Windows endpoint project owns future Windows workstation provisioning, maintenance, customization and recovery engineering.
 
 ## Imported source and provenance
 
