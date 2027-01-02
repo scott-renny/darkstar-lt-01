@@ -218,7 +218,7 @@ Project Hermes is part of a broader engineering portfolio.
 
 -   legacy server infrastructure --- Infrastructure Engineering
 -   Linux engineering workstation --- Primary Engineering Workstation
--   future automation platform --- Physical Infrastructure Documentation
+-   Physical infrastructure documentation
 -   Project Argus --- Monitoring Platform
 -   Project Hestia --- Media Infrastructure
 
