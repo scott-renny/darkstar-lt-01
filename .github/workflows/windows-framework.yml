@@ -30,8 +30,8 @@ jobs:
           persist-credentials: false
       - name: Install Pester
         run: |
-          Install-Module Pester -MinimumVersion 5.5.0 -Scope CurrentUser -Force -SkipPublisherCheck
-          Import-Module Pester -MinimumVersion 5.5.0 -Force
+          Install-Module Pester -RequiredVersion 6.3.0 -Repository PSGallery -Scope CurrentUser -Force
+          Import-Module Pester -RequiredVersion 6.3.0 -Force
           Get-Module Pester | Select-Object Name, Version
       - name: Validate PowerShell syntax and module manifests
         run: |
@@ -56,6 +56,6 @@ jobs:
           $configuration.Output.Verbosity = 'Detailed'
           $result = Invoke-Pester -Configuration $configuration
           Write-Host "Passed: $($result.PassedCount); Failed: $($result.FailedCount); Skipped: $($result.SkippedCount); Total: $($result.TotalCount)"
-          if ($result.FailedCount -gt 0 -or $result.PassedCount -lt 382) {
-            throw "Regression gate failed: expected at least 382 passing tests and zero failures."
+          if ($result.FailedCount -gt 0 -or $result.SkippedCount -gt 0 -or $result.PassedCount -lt 382) {
+            throw "Regression gate failed: expected at least 382 passing tests, zero failures and zero skipped tests."
           }
