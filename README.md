@@ -1,9 +1,9 @@
-# DARKSTAR-LT-01
+# Windows Engineering Endpoint
 ### Windows endpoint engineering and administration
 
 Part of [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) · [Portfolio](https://scott-renny.github.io/)
 
-This project documents a Windows 11 engineering endpoint used for administration, training and multicloud development. It complements [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01), the Linux workstation.
+This project documents a Windows 11 engineering endpoint used for administration, training and multicloud development. It complements primary Linux workstation, the Linux workstation.
 
 ## Engineering baseline
 
@@ -18,7 +18,7 @@ Recorded December 2026; not a fresh live audit.
 | AWS CLI, Azure CLI, Google Cloud SDK | Installed, updated and version-checked |
 | Infrastructure and scripting tools | Terraform, Python, Git, GitHub CLI and PSScriptAnalyzer validated |
 | Remote access | Tailscale service and SSH to the legacy server verified; GitHub SSH access verified |
-| SSH to MAIN-01 | Authorized access verified after Tailscale restart and full reboot, December 19 |
+| SSH to primary Linux workstation | Authorized access verified after Tailscale restart and full reboot, December 19 |
 | Endpoint monitoring | Wazuh 5.0.0 agent; fresh private-overlay telemetry, Defender test detection/quarantine and Controlled Folder Access ingestion verified |
 | Endpoint protection and recovery | Defender correlation, selected firewall telemetry, ASR audit configuration and retention changes validated; runtime ASR observation and independent recovery open |
 
@@ -44,7 +44,7 @@ Based on the documented December 2026 baseline. Source: [baseline and acceptance
 - [Read-only endpoint audit](scripts/Get-EndpointBaseline.ps1) — integrity, static analysis and elevated/standard-user execution verified.
 - [December 18 endpoint maintenance and telemetry journal](https://scott-renny.github.io/journal/validating-darkstar-lt-01-monitoring.html)
 - [Historical maintenance journal](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html)
-- [Project Hermes](https://github.com/scott-renny/project-hermes) — retired historical Windows provisioning framework; LT-01 now owns the [imported Windows framework](framework/windows). Exact pinned source integrity and fresh isolated Windows regression are verified: 382 passed, zero failed or skipped; 15 module manifests valid. No live workstation change or recovery acceptance is implied. See [transition record](docs/hermes-transition.md).
+- [Project Hermes](https://github.com/scott-renny/project-hermes) — retired historical Windows provisioning framework; Windows endpoint now owns the [imported Windows framework](framework/windows). Exact pinned source integrity and fresh isolated Windows regression are verified: 382 passed, zero failed or skipped; 15 module manifests valid. No live workstation change or recovery acceptance is implied. See [transition record](docs/hermes-transition.md).
 - [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) — cloud labs and Terraform learning.
 
 ## Security and boundaries
@@ -53,7 +53,7 @@ No credentials, private addresses, device identifiers, raw audit reports or reco
 
 ## Next steps
 
-Local maintenance and core endpoint security checks are complete for this scope. MAIN-01 was offline at the original check; authorized SSH was subsequently validated during its commissioning. Verify monitoring from a genuinely off-site connection when available, confirm independent access to the encryption recovery key without disclosing it, and document recovery after the planned DRP implementation is separately approved and tested. The scoped commissioning and maintenance evidence below does not imply formal GRC control acceptance.
+Local maintenance and core endpoint security checks are complete for this scope. primary Linux workstation was offline at the original check; authorized SSH was subsequently validated during its commissioning. Verify monitoring from a genuinely off-site connection when available, confirm independent access to the encryption recovery key without disclosing it, and document recovery after the planned DRP implementation is separately approved and tested. The scoped commissioning and maintenance evidence below does not imply formal GRC control acceptance.
 
 ## December 16 scoped verification
 
@@ -69,7 +69,7 @@ The native endpoint security assessment verified Defender, ransomware and cloud 
 
 See [baseline and acceptance](docs/baseline.md) for the scoped evidence and remaining dependencies. No secrets, private network addresses, raw logs, or identity keys are published.
 
-December 19 cross-system evidence: LT-01 verified Conftest's Linux release SHA-256 and GitHub artifact provenance before a matching archive was installed on MAIN-01. This was verification of a Linux artifact, not a new Windows Conftest installation. See [MAIN-01 toolkit record](https://github.com/scott-renny/darkstar-main-01/blob/main/docs/build/commissioning-journal.md#entry-009--engineering-toolkit-and-final-commissioning-health-checkpoint-2026-12-19).
+December 19 cross-system evidence: Windows endpoint verified Conftest's Linux release SHA-256 and GitHub artifact provenance before a matching archive was installed on primary Linux workstation. This was verification of a Linux artifact, not a new Windows Conftest installation. See primary Linux workstation.
 
 ## December 21–22 Wazuh 5 checkpoint
 
