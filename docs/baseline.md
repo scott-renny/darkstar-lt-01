@@ -1,4 +1,5 @@
 # Endpoint baseline and acceptance
+> **Public sanitization notice:** Internal workstation, endpoint and legacy-server identifiers have been replaced with role descriptions. Linked public records are sanitized summaries; detailed operational evidence remains private.
 
 Recorded work: December 6–13, 2026. Documentation established December 16.
 
@@ -7,7 +8,7 @@ Recorded work: December 6–13, 2026. Documentation established December 16.
 | Host identity | Standard hostname | Recorded complete |
 | Docker | Disposable hello-world container succeeds | Recorded pass |
 | WSL | Required Docker backend starts | Verified; separate development distribution intentionally unnecessary |
-| SSH | Intended access verified for required systems | Legacy server and GitHub access verified; MAIN-01 offline at final check; negative authorization tests not revalidated |
+| SSH | Intended access verified for required systems | Legacy server and GitHub access verified; Linux workstation offline at final check; negative authorization tests not revalidated |
 | Endpoint protection | Firewall, encryption, Secure Boot, Defender and updates assessed | Core local checks passed; formal GRC control assessment remains open |
 | Endpoint monitoring | Standard identity active; Sysmon and file integrity data reach manager | Verified on private overlay; independent off-site test outstanding |
 | Recovery | DRP design documented; approved implementation and successful restore needed | Dependency |
@@ -49,7 +50,7 @@ The following results are based on operator-provided command output, not an inde
 | Recovery environment | Windows RE enabled; neither recovery-key accessibility nor a restore was verified |
 | Security services | Defender, network inspection, firewall, Windows Security, Wazuh and Tailscale running |
 | Audit script | Reviewed Git blob `8f5c08dd5b6365990df376f79123d1a6bef54c02` matched local clone; PSScriptAnalyzer reported no diagnostics; elevated and standard-user JSON execution passed. Standard-user Secure Boot correctly returned unknown (insufficient privilege); independent elevated result was true. |
-| MAIN-01 SSH | Tailnet peer offline at final check; SSH alias present, live authentication deferred to MAIN-01 commissioning |
+| Linux workstation SSH | Tailnet peer offline at final check; SSH alias present, live authentication deferred to Linux workstation commissioning |
 
 ### Acceptance boundaries
 
@@ -57,14 +58,14 @@ The following results are based on operator-provided command output, not an inde
 - Core native security checks and audit script runtime validation passed based on operator output; formal GRC control effectiveness and CIS compliance remain unassessed. A recovery password protector exists; independent retrieval must still be confirmed privately.
 - The Windows 11 Enterprise assessment policy was observed running on a Windows 11 Home endpoint. A completed scan is not a claim of CIS benchmark compliance; applicability of findings must be assessed separately.
 - Actual off-site overlay connectivity is not proven by a test performed at home. Validate during the next appropriate off-site opportunity. The endpoint will require reassessment during the planned NetBird migration.
-- MAIN-01 was offline at the final check; live SSH acceptance is a dependency of its commissioning.
+- Linux workstation was offline at the final check; live SSH acceptance is a dependency of its commissioning.
 - No new infrastructure automation service was deployed; centralized patching and AI-assisted SOC integration remain future work.
 
 Only sanitized summaries are published. Raw evidence and addressing details remain private.
 
 ## December 19 cross-system follow-up
 
-The designated laptop successfully authenticated to MAIN-01 after the workstation's Tailscale upgrade and SSH readiness repair, including a deliberate Tailscale service restart. This supersedes the earlier availability blocker for the scoped positive path; a subsequent controlled workstation reboot also passed authorized laptop SSH; fresh denial tests and off-site validation remain open. See the [MAIN-01 commissioning journal](https://github.com/scott-renny/darkstar-main-01/blob/main/docs/build/commissioning-journal.md). The Atlas manager reported both endpoint agents active after MAIN-01 onboarding; no new laptop settings were changed.
+The designated laptop successfully authenticated to Linux workstation after the workstation's Tailscale upgrade and SSH readiness repair, including a deliberate Tailscale service restart. This supersedes the earlier availability blocker for the scoped positive path; a subsequent controlled workstation reboot also passed authorized laptop SSH; fresh denial tests and off-site validation remain open. See the [Linux workstation commissioning journal](https://scott-renny.github.io/journal/linux-workstation-commissioning-monitoring.html). The legacy server manager reported both endpoint agents active after Linux workstation onboarding; no new laptop settings were changed.
 
 ## December 20 hardware authentication follow-up
 
@@ -75,8 +76,8 @@ Owner-provided Linux discovery and PIN-authenticated metadata confirmed the assi
 - Agent 5.0.0, service automatic/running, private-overlay telemetry verified centrally.
 - Defender Operational channel collected; EICAR detection (1116) and remediation (1117), plus Controlled Folder Access block (1123) confirmed centrally. Test fixture removed. Defender real-time, behavior, firewall and tamper protection remained enabled; Controlled Folder Access not bypassed.
 - Migration/transfer and identified residual artifacts removed; owner manually removed six protected Documents items and verified absence. Current active configuration hash unchanged; no claim of secure erasure or full endpoint assurance.
-- Independent recovery and broader control/coverage tests remain open. [Central acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
+- Independent recovery and broader control/coverage tests remain open. [Central acceptance](https://scott-renny.github.io/journal/wazuh5-production-acceptance.html).
 
-## December 22 — Atlas post-maintenance access checkpoint
+## December 22 — legacy server post-maintenance access checkpoint
 
-Owner reconnected from LT-01 to Atlas using approved SSH after the controlled server reboot; recent telemetry from LT-01 and the other two agents was confirmed centrally. No additional LT-01 configuration or endpoint tests in this server maintenance scope. [Sanitized maintenance acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).
+Owner reconnected from Windows endpoint to legacy server using approved SSH after the controlled server reboot; recent telemetry from Windows endpoint and the other two agents was confirmed centrally. No additional Windows endpoint configuration or endpoint tests in this server maintenance scope. [Sanitized maintenance acceptance](https://scott-renny.github.io/journal/legacy-server-production-maintenance.html).
