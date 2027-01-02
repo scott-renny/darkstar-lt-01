@@ -656,4 +656,4 @@ The desktop and taskbar configuration was validated through a complete reboot.
 
 ## Related independent project
 
-the Windows endpoint engineering project documents Windows endpoint engineering independently. No Hermes integration or re-provisioning is planned.
+The related Windows endpoint project documents its independent engineering work. No Hermes integration or re-provisioning is planned.
