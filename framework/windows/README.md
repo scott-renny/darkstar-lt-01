@@ -10,7 +10,7 @@
 
 </div>
 
-> **Historical framework, now owned by DARKSTAR-LT-01.** This README records the retired Hermes release history. Current source lives here; see the [LT-01 transition and acceptance record](../../docs/hermes-transition.md). Historical test counts are not fresh acceptance. Do not deploy workstation changes without current approval.
+> **Historical framework, now maintained within the Windows endpoint engineering project.** This README records the retired Hermes release history. Current source lives here; see the [Windows endpoint transition and acceptance record](../../docs/hermes-transition.md). Historical test counts are not fresh acceptance. Do not deploy workstation changes without current approval.
 
 [Overview](#overview) · [Current Status](#current-status) · [Project Objectives](#project-objectives) · [Quick Start](#quick-start) · [Architecture](#architecture) · [Module Standards](#module-standards)
 
@@ -181,8 +181,8 @@ and recoverable workflow for the supported Windows 11 workstation profile.
 Clone the repository:
 
 ```powershell
-git clone https://github.com/scott-renny/darkstar-lt-01.git
-cd darkstar-lt-01/framework/windows
+git clone <REPOSITORY_URL>
+cd <REPOSITORY_DIRECTORY>/framework/windows
 ```
 
 Validate the local environment:
@@ -656,4 +656,4 @@ The desktop and taskbar configuration was validated through a complete reboot.
 
 ## Related independent project
 
-[DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) documents Windows endpoint engineering independently. No Hermes integration or re-provisioning is planned.
+The related Windows endpoint project documents its independent engineering work. No Hermes integration or re-provisioning is planned.

@@ -1,4 +1,5 @@
 # Windows endpoint security hardening — December 28, 2026
+> **Public sanitization notice:** Internal system codenames and repository paths have been replaced with role descriptions and sanitized public journal links. Detailed operational evidence remains private.
 
 **Disposition:** Scoped operational acceptance passed; ASR observation and wider assurance remain open. Owner-executed changes and terminal evidence, not an independent audit.
 
@@ -24,4 +25,4 @@
 
 Selected firewall records provide operational telemetry, not complete packet or connection audit coverage or an automated response. Local event retention and filtering are intentionally separate from central collection. The final collector revision passed a service restart and live ingestion, not another reboot. Prolonged collection interruption, rotated-log recovery, independent restore and full control assurance remain unverified. Review ASR after at least seven days (January 4, 2027), extend for representative workloads; do not promote to blocking without separate approval. Recheck retention using observed growth, and final collector persistence at the next planned reboot.
 
-Raw evidence, local paths, network identifiers, rule expressions and recovery material remain private. See [Atlas central acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-selective-ips-2026-12-27.md) and [program summary](https://github.com/scott-renny/darkstar-labs/blob/main/docs/security-maintenance-closeout-2026-12-28.md) for cross-system context.
+Raw evidence, local paths, network identifiers, rule expressions and recovery material remain private. See [legacy server central acceptance](https://scott-renny.github.io/journal/scoped-security-hardening-and-validation.html) and [program summary](https://github.com/scott-renny/darkstar-labs/blob/main/docs/security-maintenance-closeout-2026-12-28.md) for cross-system context.
