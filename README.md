@@ -43,7 +43,7 @@ Based on the documented December 2026 baseline. Source: [baseline and acceptance
 - [Baseline and acceptance](docs/baseline.md)
 - [Read-only endpoint audit](scripts/Get-EndpointBaseline.ps1) — integrity, static analysis and elevated/standard-user execution verified.
 - [December 18 endpoint maintenance and telemetry journal](https://scott-renny.github.io/journal/)
-- [Historical maintenance journal](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html)
+- [Historical maintenance journal](https://scott-renny.github.io/journal/maintaining-windows-endpoint-and-legacy-server.html)
 - [Project Hermes](https://github.com/scott-renny/project-hermes) — retired historical Windows provisioning framework; Windows endpoint now owns the [imported Windows framework](framework/windows). Exact pinned source integrity and fresh isolated Windows regression are verified: 382 passed, zero failed or skipped; 15 module manifests valid. No live workstation change or recovery acceptance is implied. See [transition record](docs/hermes-transition.md).
 - [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) — cloud labs and Terraform learning.
 
