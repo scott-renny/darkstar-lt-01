@@ -73,6 +73,6 @@ December 19 cross-system evidence: Windows endpoint verified Conftest's Linux re
 
 ## December 21–22 Wazuh 5 checkpoint
 
-Wazuh 5 agent service and telemetry to the central security manager verified. Defender detected/quarantined the benign EICAR fixture; Controlled Folder Access blocked a protected-folder modification and the event appeared centrally. Targeted obsolete migration artifacts and test files were removed without changing the active configuration or weakening Defender/firewall controls. [Endpoint baseline](docs/baseline.md) · [Central acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
+Wazuh 5 agent service and telemetry to the central security manager verified. Defender detected/quarantined the benign EICAR fixture; Controlled Folder Access blocked a protected-folder modification and the event appeared centrally. Targeted obsolete migration artifacts and test files were removed without changing the active configuration or weakening Defender/firewall controls. [Endpoint baseline](docs/baseline.md) · [Central acceptance](https://scott-renny.github.io/journal/wazuh5-production-acceptance.html).
 
-December 22: approved SSH reconnect after the legacy server reboot and fresh centralized telemetry confirmed within the server maintenance scope. [Sanitized maintenance acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).
+December 22: approved SSH reconnect after the legacy server reboot and fresh centralized telemetry confirmed within the server maintenance scope. [Sanitized maintenance acceptance](https://scott-renny.github.io/journal/legacy-server-production-maintenance.html).
