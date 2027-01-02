@@ -3,7 +3,7 @@
 
 Part of [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) · [Portfolio](https://scott-renny.github.io/)
 
-This project documents a Windows 11 engineering endpoint used for administration, training and multicloud development. It complements primary Linux workstation, the Linux workstation.
+This project documents a Windows 11 engineering endpoint used for administration, training and multicloud development. It complements the separate Linux engineering workstation.
 
 ## Engineering baseline
 
@@ -18,7 +18,7 @@ Recorded December 2026; not a fresh live audit.
 | AWS CLI, Azure CLI, Google Cloud SDK | Installed, updated and version-checked |
 | Infrastructure and scripting tools | Terraform, Python, Git, GitHub CLI and PSScriptAnalyzer validated |
 | Remote access | Tailscale service and SSH to the legacy server verified; GitHub SSH access verified |
-| SSH to primary Linux workstation | Authorized access verified after Tailscale restart and full reboot, December 19 |
+| SSH to Linux engineering workstation | Authorized access verified after Tailscale restart and full reboot, December 19 |
 | Endpoint monitoring | Wazuh 5.0.0 agent; fresh private-overlay telemetry, Defender test detection/quarantine and Controlled Folder Access ingestion verified |
 | Endpoint protection and recovery | Defender correlation, selected firewall telemetry, ASR audit configuration and retention changes validated; runtime ASR observation and independent recovery open |
 
@@ -53,7 +53,7 @@ No credentials, private addresses, device identifiers, raw audit reports or reco
 
 ## Next steps
 
-Local maintenance and core endpoint security checks are complete for this scope. primary Linux workstation was offline at the original check; authorized SSH was subsequently validated during its commissioning. Verify monitoring from a genuinely off-site connection when available, confirm independent access to the encryption recovery key without disclosing it, and document recovery after the planned DRP implementation is separately approved and tested. The scoped commissioning and maintenance evidence below does not imply formal GRC control acceptance.
+Local maintenance and core endpoint security checks are complete for this scope. The Linux engineering workstation was offline during the original check; authorized SSH was subsequently validated during its commissioning. Verify monitoring from a genuinely off-site connection when available, confirm independent access to the encryption recovery key without disclosing it, and document recovery after the planned DRP implementation is separately approved and tested. The scoped commissioning and maintenance evidence below does not imply formal GRC control acceptance.
 
 ## December 16 scoped verification
 
@@ -69,10 +69,10 @@ The native endpoint security assessment verified Defender, ransomware and cloud 
 
 See [baseline and acceptance](docs/baseline.md) for the scoped evidence and remaining dependencies. No secrets, private network addresses, raw logs, or identity keys are published.
 
-December 19 cross-system evidence: Windows endpoint verified Conftest's Linux release SHA-256 and GitHub artifact provenance before a matching archive was installed on primary Linux workstation. This was verification of a Linux artifact, not a new Windows Conftest installation. See primary Linux workstation.
+December 19 cross-system evidence: Windows endpoint verified Conftest's Linux release SHA-256 and GitHub artifact provenance before a matching archive was installed on primary Linux workstation. This was verification of a Linux artifact, not a new Windows Conftest installation. See the Linux engineering workstation project.
 
 ## December 21–22 Wazuh 5 checkpoint
 
-Wazuh 5 agent service and telemetry to Atlas verified. Defender detected/quarantined the benign EICAR fixture; Controlled Folder Access blocked a protected-folder modification and the event appeared centrally. Targeted obsolete migration artifacts and test files were removed without changing the active configuration or weakening Defender/firewall controls. [Endpoint baseline](docs/baseline.md) · [Central acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
+Wazuh 5 agent service and telemetry to the central security manager verified. Defender detected/quarantined the benign EICAR fixture; Controlled Folder Access blocked a protected-folder modification and the event appeared centrally. Targeted obsolete migration artifacts and test files were removed without changing the active configuration or weakening Defender/firewall controls. [Endpoint baseline](docs/baseline.md) · [Central acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md).
 
-December 22: approved SSH reconnect after the Atlas reboot and fresh centralized telemetry confirmed within the server maintenance scope. [Sanitized maintenance acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).
+December 22: approved SSH reconnect after the legacy server reboot and fresh centralized telemetry confirmed within the server maintenance scope. [Sanitized maintenance acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-production-maintenance-2026-12-22.md).
