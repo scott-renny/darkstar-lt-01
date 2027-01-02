@@ -30,8 +30,8 @@ jobs:
           persist-credentials: false
       - name: Install Pester
         run: |
-          Install-Module Pester -RequiredVersion 5.7.1 -Repository PSGallery -Scope CurrentUser -Force
-          Import-Module Pester -RequiredVersion 5.7.1 -Force
+          Install-Module Pester -RequiredVersion 6.3.0 -Repository PSGallery -Scope CurrentUser -Force
+          Import-Module Pester -RequiredVersion 6.3.0 -Force
           Get-Module Pester | Select-Object Name, Version
       - name: Validate PowerShell syntax and module manifests
         run: |
