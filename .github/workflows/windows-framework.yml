@@ -1,4 +1,4 @@
-name: LT-01 Windows framework regression
+name: Windows endpoint framework regression
 
 on:
   push:
