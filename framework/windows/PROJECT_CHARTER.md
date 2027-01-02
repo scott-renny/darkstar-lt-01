@@ -216,9 +216,9 @@ A phase is complete only when:
 
 Project Hermes is part of a broader engineering portfolio.
 
--   Project Atlas --- Infrastructure Engineering
--   Project Hydra --- Primary Engineering Workstation
--   Project Olympus --- Physical Infrastructure Documentation
+-   legacy server infrastructure --- Infrastructure Engineering
+-   Linux engineering workstation --- Primary Engineering Workstation
+-   future automation platform --- Physical Infrastructure Documentation
 -   Project Argus --- Monitoring Platform
 -   Project Hestia --- Media Infrastructure
 
