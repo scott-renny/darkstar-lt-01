@@ -431,7 +431,7 @@ Stable does not mean every possible workstation feature is implemented. It means
 
 The following areas are not dependencies for the initial Hermes workstation framework:
 
-- Server infrastructure supplied by legacy server infrastructure
+- Server infrastructure supplied by the legacy environment
 - Broader Cyber Operations Center architecture and security standards
 - Artificial intelligence integration
 - Enterprise Active Directory or centralized device management
